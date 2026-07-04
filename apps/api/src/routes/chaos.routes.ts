@@ -1,0 +1,1 @@
+import {Router} from "express"; import * as c from "../controllers/chaos.controller"; const r=Router(); r.get("/",c.list); r.post("/",c.trigger); export default r;

@@ -1,0 +1,1 @@
+import {prisma} from "../config/database"; export const jobLog=(jobId:string,message:string,level="INFO",metadata?:any)=>prisma.jobLog.create({data:{jobId,message,level,metadata}});

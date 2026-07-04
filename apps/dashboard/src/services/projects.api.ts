@@ -1,0 +1,1 @@
+import {api} from "./api"; export const getProjects=()=>api.get("/projects").then(r=>r.data); export const createProject=(d:any)=>api.post("/projects",d).then(r=>r.data);

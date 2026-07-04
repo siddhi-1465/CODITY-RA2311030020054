@@ -1,0 +1,1 @@
+export function QueueHealthScore({score=100}:any){return <div className="score"><b>{score}</b><span>/100 HEALTH</span></div>}

@@ -1,0 +1,1 @@
+import {describe,it,expect} from "vitest"; import {healthScore} from "../src/utils/health-score"; describe("queue health",()=>it("stays bounded",()=>expect(healthScore({failureRate:9,queueLatency:999999,capacity:0})).toBe(0)));

@@ -1,0 +1,1 @@
+export function QueueConfiguration({queue}:any){return <pre className="terminal">{JSON.stringify({priority:queue.priority,concurrencyLimit:queue.concurrencyLimit,retryPolicy:queue.retryPolicy},null,2)}</pre>}

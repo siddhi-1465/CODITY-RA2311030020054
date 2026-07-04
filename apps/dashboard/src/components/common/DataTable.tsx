@@ -1,0 +1,1 @@
+export function DataTable({columns,rows}:any){return <div className="table-wrap"><table><thead><tr>{columns.map((c:any)=><th key={c.key}>{c.label}</th>)}</tr></thead><tbody>{rows.map((r:any)=><tr key={r.id}>{columns.map((c:any)=><td key={c.key}>{c.render?c.render(r):r[c.key]}</td>)}</tr>)}</tbody></table></div>}

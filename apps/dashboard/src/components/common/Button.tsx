@@ -1,0 +1,1 @@
+import React from "react"; export function Button({children,className="",...p}:any){return <button className={`btn ${className}`} {...p}>{children}</button>}

@@ -1,0 +1,1 @@
+import {Router} from "express"; import {analyze} from "../controllers/ai.controller"; const r=Router(); r.get("/failures",analyze); export default r;

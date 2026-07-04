@@ -1,0 +1,1 @@
+import {api} from "./api"; export const getMetrics=()=>api.get("/metrics").then(r=>r.data); export const getThroughput=()=>api.get("/metrics/throughput").then(r=>r.data);

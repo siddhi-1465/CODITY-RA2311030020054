@@ -1,0 +1,1 @@
+export function RegisterPage(){return <div>Registration is available through POST /api/auth/register.</div>}

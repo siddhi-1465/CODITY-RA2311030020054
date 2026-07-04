@@ -1,0 +1,1 @@
+import {sleep} from "../utils/sleep"; export async function imageExecutor(payload:any){await sleep(1200); if(payload?.corrupt)throw new Error("IMAGE_DECODE_FAILED: corrupt input"); return {width:1280,height:720,format:"webp"};}

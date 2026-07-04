@@ -1,0 +1,1 @@
+import {describe,it,expect} from "vitest"; import {hashPassword,comparePassword} from "../src/utils/password"; describe("password",()=>it("hashes and verifies",async()=>{const h=await hashPassword("secret");expect(await comparePassword("secret",h)).toBe(true)}));

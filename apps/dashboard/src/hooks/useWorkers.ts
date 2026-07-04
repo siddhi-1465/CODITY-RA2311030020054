@@ -1,0 +1,1 @@
+import {useEffect,useState} from "react"; import {getWorkers} from "../services/workers.api"; export function useWorkers(){const [workers,setWorkers]=useState<any[]>([]);const load=()=>getWorkers().then(setWorkers);useEffect(()=>{load();const t=setInterval(load,2500);return()=>clearInterval(t)},[]);return {workers,reload:load}}

@@ -1,0 +1,1 @@
+import {Request,Response,NextFunction} from "express"; import * as s from "../services/auth.service"; export const register=async(req:Request,res:Response,n:NextFunction)=>{try{res.status(201).json(await s.register(req.body))}catch(e){n(e)}}; export const login=async(req:Request,res:Response,n:NextFunction)=>{try{res.json(await s.login(req.body))}catch(e){n(e)}};

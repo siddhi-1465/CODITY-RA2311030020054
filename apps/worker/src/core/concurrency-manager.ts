@@ -1,0 +1,1 @@
+export class ConcurrencyManager { active=0; constructor(public limit:number){} canRun(){return this.active<this.limit} acquire(){if(!this.canRun())return false;this.active++;return true} release(){this.active=Math.max(0,this.active-1)} }

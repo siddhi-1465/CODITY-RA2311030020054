@@ -1,0 +1,1 @@
+import {describe,it,expect} from "vitest"; import {ConcurrencyManager} from "../src/core/concurrency-manager"; describe("concurrency",()=>it("enforces limit",()=>{const c=new ConcurrencyManager(1);expect(c.acquire()).toBe(true);expect(c.acquire()).toBe(false)}));

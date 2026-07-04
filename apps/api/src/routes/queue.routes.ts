@@ -1,0 +1,1 @@
+import {Router} from "express"; import * as c from "../controllers/queue.controller"; import {validate} from "../middleware/validation.middleware"; import {queueSchema} from "../validators/queue.validator"; const r=Router(); r.get("/",c.list); r.post("/",validate(queueSchema),c.create); r.post("/:id/pause",c.pause); r.post("/:id/resume",c.resume); export default r;

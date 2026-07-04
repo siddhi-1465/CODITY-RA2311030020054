@@ -1,0 +1,1 @@
+export function gracefulShutdown(stop:()=>Promise<void>){for(const signal of ["SIGINT","SIGTERM"] as const)process.on(signal,async()=>{console.log(`Received ${signal}`);await stop();process.exit(0)});}

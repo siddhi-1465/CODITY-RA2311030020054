@@ -1,0 +1,1 @@
+export function healthScore({failureRate=0,queueLatency=0,capacity=1}:{failureRate?:number,queueLatency?:number,capacity?:number}){ return Math.max(0,Math.min(100,Math.round(100-failureRate*60-Math.min(queueLatency/1000,25)+(capacity*10)))); }

@@ -1,0 +1,1 @@
+export function WorkflowEdge(){return <div className="workflow-edge">↓</div>}

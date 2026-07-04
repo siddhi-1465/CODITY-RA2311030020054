@@ -1,0 +1,1 @@
+import {sleep} from "../utils/sleep"; export async function testExecutor(payload:any){ await sleep(Number(payload?.durationMs||800)); if(payload?.fail)throw new Error(payload.error||"Simulated test failure"); return {ok:true,processedAt:new Date().toISOString()}; }

@@ -1,0 +1,6 @@
+{
+  "name":"@codity/database","version":"1.0.0","main":"src/client.ts",
+  "scripts":{"generate":"prisma generate --schema prisma/schema.prisma","migrate":"prisma migrate dev --schema prisma/schema.prisma","seed":"tsx prisma/seed.ts"},
+  "dependencies":{"@prisma/client":"^6.3.1"},
+  "devDependencies":{"prisma":"^6.3.1","tsx":"^4.19.2"}
+}

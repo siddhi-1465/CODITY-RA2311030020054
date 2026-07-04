@@ -1,0 +1,1 @@
+import {Router} from "express"; import * as c from "../controllers/auth.controller"; import {validate} from "../middleware/validation.middleware"; import {registerSchema,loginSchema} from "../validators/auth.validator"; const r=Router(); r.post("/register",validate(registerSchema),c.register); r.post("/login",validate(loginSchema),c.login); export default r;

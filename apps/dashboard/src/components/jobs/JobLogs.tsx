@@ -1,0 +1,1 @@
+import {formatDate} from "../../utils/format-date"; export function JobLogs({logs=[]}:any){return <div className="terminal">{logs.length?logs.map((l:any)=><div key={l.id}><span>{formatDate(l.createdAt)}</span><b>[{l.level}]</b> {l.message}</div>):<div>No logs yet. Suspiciously peaceful.</div>}</div>}

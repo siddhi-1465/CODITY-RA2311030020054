@@ -1,0 +1,1 @@
+export function WorkflowNode({label,status}:any){return <div className={`workflow-node ${status?.toLowerCase()}`}><b>{label}</b><span>{status}</span></div>}

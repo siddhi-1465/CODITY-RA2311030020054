@@ -1,0 +1,1 @@
+import {api} from "./api"; export const login=(data:any)=>api.post("/auth/login",data).then(r=>r.data); export const register=(data:any)=>api.post("/auth/register",data).then(r=>r.data);

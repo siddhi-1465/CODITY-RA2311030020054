@@ -1,0 +1,1 @@
+import {prisma} from "@codity/database"; async function main(){const w=await prisma.worker.findFirst({where:{status:{in:["HEALTHY","HIGH_LOAD"]}}});if(!w)throw new Error("No live worker");await prisma.worker.update({where:{id:w.id},data:{status:"UNRESPONSIVE",lastHeartbeat:new Date(0)}});console.log("Marked worker unresponsive",w.id)}main().finally(()=>prisma.$disconnect());

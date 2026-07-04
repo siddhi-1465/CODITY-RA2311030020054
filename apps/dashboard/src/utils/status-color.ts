@@ -1,0 +1,1 @@
+export const statusClass=(s:string)=>({COMPLETED:"success",HEALTHY:"success",RUNNING:"running",HIGH_LOAD:"warning",FAILED:"danger",DEAD_LETTER:"danger",UNRESPONSIVE:"danger",QUEUED:"neutral",SCHEDULED:"neutral",RETRYING:"warning"} as any)[s]||"neutral";

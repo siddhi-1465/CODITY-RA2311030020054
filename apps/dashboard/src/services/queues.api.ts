@@ -1,0 +1,1 @@
+import {api} from "./api"; export const getQueues=()=>api.get("/queues").then(r=>r.data); export const createQueue=(d:any)=>api.post("/queues",d).then(r=>r.data); export const pauseQueue=(id:string)=>api.post(`/queues/${id}/pause`).then(r=>r.data); export const resumeQueue=(id:string)=>api.post(`/queues/${id}/resume`).then(r=>r.data);

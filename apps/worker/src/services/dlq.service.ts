@@ -1,0 +1,1 @@
+import {prisma} from "../config/database"; export async function moveToDLQ(jobId:string,reason:string){await prisma.deadLetterEntry.upsert({where:{jobId},update:{reason,failedAt:new Date()},create:{jobId,reason}}); return prisma.job.update({where:{id:jobId},data:{status:"DEAD_LETTER",workerId:null,lockedUntil:null}});}

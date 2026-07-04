@@ -1,0 +1,1 @@
+import {create} from "zustand"; export const useSystemStore=create<any>(set=>({metrics:null,setMetrics:(metrics:any)=>set({metrics})}));

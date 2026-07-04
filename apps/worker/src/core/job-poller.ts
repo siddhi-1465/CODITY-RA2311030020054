@@ -1,0 +1,2 @@
+import {claimJob} from "./job-claimer"; import {ConcurrencyManager} from "./concurrency-manager"; import {runJob} from "../services/execution.service"; import {sleep} from "../utils/sleep";
+export async function poll(workerId:string,c:ConcurrencyManager,pollMs:number,lockMs:number,isStopping:()=>boolean){while(!isStopping()){if(!c.canRun()){await sleep(100);continue} const job=await claimJob(workerId,lockMs); if(!job){await sleep(pollMs);continue} c.acquire(); runJob(job,workerId).catch(console.error).finally(()=>c.release());}}

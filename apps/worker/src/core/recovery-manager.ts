@@ -1,0 +1,2 @@
+import {prisma} from "../config/database";
+export async function recoverStaleJobs(){const stale=new Date(Date.now()-15000); const workers=await prisma.worker.findMany({where:{lastHeartbeat:{lt:stale},status:{in:["HEALTHY","HIGH_LOAD"]}}}); if(!workers.length)return 0; const ids=workers.map(w=>w.id); await prisma.worker.updateMany({where:{id:{in:ids}},data:{status:"UNRESPONSIVE"}}); const r=await prisma.job.updateMany({where:{workerId:{in:ids},status:{in:["CLAIMED","RUNNING"]}},data:{status:"QUEUED",workerId:null,lockedUntil:null}}); return r.count;}

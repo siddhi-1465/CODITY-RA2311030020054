@@ -1,0 +1,1 @@
+import {statusClass} from "../../utils/status-color"; export function Badge({status}:any){return <span className={`badge ${statusClass(status)}`}>{status}</span>}

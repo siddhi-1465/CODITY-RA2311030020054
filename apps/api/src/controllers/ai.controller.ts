@@ -1,0 +1,1 @@
+import {Request,Response,NextFunction} from "express"; import {analyzeFailures} from "../services/ai-failure.service"; export const analyze=async(_req:Request,res:Response,n:NextFunction)=>{try{res.json(await analyzeFailures())}catch(e){n(e)}};

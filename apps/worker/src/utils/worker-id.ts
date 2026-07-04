@@ -1,0 +1,1 @@
+import os from "os"; import crypto from "crypto"; export const workerId=()=>`worker-${os.hostname()}-${process.pid}-${crypto.randomBytes(2).toString("hex")}`;

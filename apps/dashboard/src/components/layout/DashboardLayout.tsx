@@ -1,0 +1,1 @@
+import {Outlet} from "react-router-dom"; import {Sidebar} from "./Sidebar"; import {Navbar} from "./Navbar"; import {useSocket} from "../../hooks/useSocket"; export function DashboardLayout(){useSocket();return <div className="shell"><Sidebar/><main className="main"><Navbar/><div className="content"><Outlet/></div></main></div>}

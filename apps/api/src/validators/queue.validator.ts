@@ -1,0 +1,1 @@
+import {z} from "zod"; export const queueSchema=z.object({name:z.string().min(2),projectId:z.string(),priority:z.number().int().min(1).max(10).default(5),concurrencyLimit:z.number().int().min(1).max(100).default(5),retryPolicyId:z.string().optional()});

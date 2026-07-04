@@ -1,0 +1,1 @@
+import {FailureCluster} from "./FailureCluster"; export function FailureDetective({clusters=[]}:any){return <div className="card-grid">{clusters.map((c:any)=><FailureCluster key={c.fingerprint} cluster={c}/>)}</div>}

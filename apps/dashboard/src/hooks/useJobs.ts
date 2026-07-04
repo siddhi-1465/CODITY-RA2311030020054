@@ -1,0 +1,1 @@
+import {useEffect,useState} from "react"; import {getJobs} from "../services/jobs.api"; export function useJobs(params:any={}){const [data,setData]=useState<any>({items:[]});const load=()=>getJobs(params).then(setData);useEffect(()=>{load();const t=setInterval(load,2500);return()=>clearInterval(t)},[JSON.stringify(params)]);return {data,reload:load}}

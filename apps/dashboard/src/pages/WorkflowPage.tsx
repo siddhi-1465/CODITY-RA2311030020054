@@ -1,0 +1,1 @@
+import {WorkflowCanvas} from "../components/workflow/WorkflowCanvas"; export function WorkflowPage(){return <><div className="page-head"><div><span className="eyebrow">DEPENDENCY GRAPH</span><h1>Workflow Builder</h1><p>Visual dependency orchestration. The backend already blocks jobs until prerequisites complete.</p></div></div><div className="card"><WorkflowCanvas/></div></>}

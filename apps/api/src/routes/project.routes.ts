@@ -1,0 +1,1 @@
+import {Router} from "express"; import * as c from "../controllers/project.controller"; import {validate} from "../middleware/validation.middleware"; import {projectSchema} from "../validators/project.validator"; const r=Router(); r.get("/",c.list); r.post("/",validate(projectSchema),c.create); export default r;

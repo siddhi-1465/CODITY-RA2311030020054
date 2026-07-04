@@ -1,0 +1,1 @@
+export function retryDelay(strategy:string, attempt:number, base=1000, max=60000){ const d=strategy==="FIXED"?base:strategy==="LINEAR"?base*attempt:base*Math.pow(2,attempt-1); return Math.min(d,max); }

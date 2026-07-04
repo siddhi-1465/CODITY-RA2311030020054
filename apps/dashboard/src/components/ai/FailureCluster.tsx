@@ -1,0 +1,1 @@
+export function FailureCluster({cluster}:any){return <div className="card cluster"><div className="section-title"><h3>{cluster.title}</h3><strong>{Math.round(cluster.confidence*100)}%</strong></div><p>{cluster.summary}</p><pre>{cluster.error}</pre><span>{cluster.jobCount} matching executions</span></div>}

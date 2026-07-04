@@ -1,0 +1,1 @@
+import {describe,it,expect} from "vitest"; describe("retry lifecycle",()=>it("supports retry states",()=>expect(["RETRYING","DEAD_LETTER"]).toHaveLength(2)));

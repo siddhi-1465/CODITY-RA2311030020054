@@ -1,0 +1,1 @@
+import {sleep} from "../utils/sleep"; export async function emailExecutor(payload:any){await sleep(500); if(!payload?.to)throw new Error("SMTP_VALIDATION: recipient missing"); return {delivered:true,to:payload.to};}

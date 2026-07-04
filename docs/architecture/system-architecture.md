@@ -1,0 +1,2 @@
+# CODITY System Architecture
+The React control center communicates with the Express API through REST and Socket.IO. PostgreSQL is the source of truth. Independent worker processes poll PostgreSQL and atomically claim work with `SELECT ... FOR UPDATE SKIP LOCKED`. Workers execute jobs concurrently within a local semaphore, persist execution history and emit heartbeats. A recovery loop marks stale workers unresponsive and returns interrupted jobs to the queue.

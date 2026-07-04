@@ -1,0 +1,1 @@
+export function HeartbeatPulse({active=true}:any){return <span className={`heartbeat ${active?"beating":""}`}>♥</span>}

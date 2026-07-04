@@ -1,0 +1,1 @@
+import {Request,Response,NextFunction} from "express"; import * as s from "../services/worker.service"; export const list=async(_req:Request,res:Response,n:NextFunction)=>{try{res.json(await s.listWorkers())}catch(e){n(e)}}; export const get=async(req:Request,res:Response,n:NextFunction)=>{try{res.json(await s.getWorker(req.params.id))}catch(e){n(e)}};

@@ -1,0 +1,1 @@
+import {prisma} from "@codity/database"; async function main(){const q=await prisma.queue.findFirst();if(!q)throw new Error("Seed first");await prisma.job.createMany({data:Array.from({length:1000},(_,i)=>({name:`Batch ${i+1}`,type:"test",payload:{durationMs:200},queueId:q.id,priority:5}))});console.log("Created 1000 jobs")}main().finally(()=>prisma.$disconnect());

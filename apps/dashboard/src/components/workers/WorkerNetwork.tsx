@@ -1,0 +1,1 @@
+import {WorkerNode} from "./WorkerNode"; export function WorkerNetwork({workers=[]}:any){return <div className="network"><div className="queue-core"><b>JOB QUEUES</b><span>ATOMIC CLAIM BUS</span></div>{workers.map((w:any,i:number)=><div className={`network-node n${i%8}`} key={w.id}><WorkerNode worker={w}/></div>)}</div>}

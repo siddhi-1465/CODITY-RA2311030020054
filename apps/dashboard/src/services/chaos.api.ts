@@ -1,0 +1,1 @@
+import {api} from "./api"; export const getChaosEvents=()=>api.get("/chaos").then(r=>r.data); export const triggerChaos=(type:string,target?:string)=>api.post("/chaos",{type,target}).then(r=>r.data);

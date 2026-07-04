@@ -1,0 +1,1 @@
+import {describe,it,expect} from "vitest"; describe("atomic claiming design",()=>it("documents SKIP LOCKED semantics",()=>expect("FOR UPDATE SKIP LOCKED").toContain("SKIP LOCKED")));

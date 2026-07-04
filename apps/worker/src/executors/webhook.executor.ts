@@ -1,0 +1,1 @@
+export async function webhookExecutor(payload:any){if(!payload?.url)throw new Error("WEBHOOK_URL_MISSING"); const r=await fetch(payload.url,{method:payload.method||"POST",headers:{"content-type":"application/json"},body:JSON.stringify(payload.body||{})}); if(!r.ok)throw new Error(`WEBHOOK_HTTP_${r.status}`); return {status:r.status};}

@@ -1,0 +1,1 @@
+import {Router} from "express"; import * as c from "../controllers/metrics.controller"; const r=Router(); r.get("/",c.metrics); r.get("/throughput",c.throughput); export default r;

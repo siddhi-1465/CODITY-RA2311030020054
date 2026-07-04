@@ -1,0 +1,1 @@
+import {sleep} from "../utils/sleep"; export async function dataExecutor(payload:any){await sleep(900); if(payload?.databaseDown)throw new Error("ECONNREFUSED PostgreSQL connection timeout"); return {rows:Number(payload?.rows||100),status:"transformed"};}

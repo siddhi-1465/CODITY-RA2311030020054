@@ -1,0 +1,1 @@
+export function Loader(){return <div className="loader">CODITY is synchronizing the chaos...</div>}

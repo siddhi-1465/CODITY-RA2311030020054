@@ -1,0 +1,1 @@
+export interface ExecutionDTO { id:string; jobId:string; workerId?:string|null; attempt:number; status:string; startedAt: string; completedAt?:string|null; durationMs?:number|null; error?:string|null; }

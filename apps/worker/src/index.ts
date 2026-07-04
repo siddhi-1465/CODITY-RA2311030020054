@@ -1,0 +1,1 @@
+import {CodityWorker} from "./core/worker"; new CodityWorker().start().catch(e=>{console.error(e);process.exit(1)});

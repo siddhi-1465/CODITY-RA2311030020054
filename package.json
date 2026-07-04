@@ -1,0 +1,20 @@
+{
+  "name": "codity",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "dev": "concurrently -n API,WORKER,DASHBOARD \"npm run dev -w @codity/api\" \"npm run dev -w @codity/worker\" \"npm run dev -w @codity/dashboard\"",
+    "dev:api": "npm run dev -w @codity/api",
+    "dev:worker": "npm run dev -w @codity/worker",
+    "dev:dashboard": "npm run dev -w @codity/dashboard",
+    "db:generate": "npm run generate -w @codity/database",
+    "db:migrate": "npm run migrate -w @codity/database",
+    "db:seed": "npm run seed -w @codity/database",
+    "test": "npm run test -w @codity/api && npm run test -w @codity/worker"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "typescript": "^5.7.3"
+  }
+}

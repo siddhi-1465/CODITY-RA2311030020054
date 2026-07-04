@@ -1,0 +1,1 @@
+import {spawn} from "child_process"; const count=Number(process.argv[2]||3); for(let i=0;i<count;i++){const p=spawn("npm",["run","dev:worker"],{shell:true,stdio:"inherit"});console.log("Spawned worker process",p.pid)}

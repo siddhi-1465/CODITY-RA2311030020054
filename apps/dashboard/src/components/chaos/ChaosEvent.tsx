@@ -1,0 +1,1 @@
+import {formatDate} from "../../utils/format-date"; export function ChaosEvent({event}:any){return <div className="event-row"><span className="danger-dot"/><div><b>{event.type}</b><small>{event.target||"SYSTEM"} · {formatDate(event.createdAt)}</small></div><span className="badge warning">{event.status}</span></div>}

@@ -1,0 +1,2 @@
+# Database Design
+CODITY uses normalized PostgreSQL tables for users, organizations, projects, queues, retry policies, jobs, executions, logs, retries, workers, heartbeats, schedules and dead-letter entries. Foreign keys model ownership and execution relationships. Cascades are used for project-owned operational records; worker references use SetNull so historical execution evidence survives worker removal. Composite indexes target queue polling, worker recovery and chronological log reads.

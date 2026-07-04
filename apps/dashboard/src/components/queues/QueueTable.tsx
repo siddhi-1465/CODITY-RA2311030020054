@@ -1,0 +1,1 @@
+import {QueueCard} from "./QueueCard"; export function QueueTable({queues,reload}:any){return <div className="card-grid">{queues.map((q:any)=><QueueCard key={q.id} queue={q} reload={reload}/>)}</div>}

@@ -1,0 +1,1 @@
+import {Request,Response,NextFunction} from "express"; import * as s from "../services/metrics.service"; export const metrics=async(_req:Request,res:Response,n:NextFunction)=>{try{res.json(await s.metrics())}catch(e){n(e)}}; export const throughput=async(_req:Request,res:Response,n:NextFunction)=>{try{res.json(await s.throughput())}catch(e){n(e)}};

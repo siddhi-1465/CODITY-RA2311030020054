@@ -1,0 +1,2 @@
+import http from "http"; import {app} from "./app"; import {env} from "./config/env"; import {initSocket} from "./websocket/socket.server"; import {connectRedis} from "./config/redis"; import {releaseScheduledJobs} from "./services/scheduler.service";
+const server=http.createServer(app); initSocket(server); connectRedis().catch(()=>console.warn("Redis unavailable; API continues without cache")); setInterval(()=>releaseScheduledJobs().catch(console.error),1000); server.listen(env.PORT,()=>console.log(`CODITY API http://localhost:${env.PORT}`));
