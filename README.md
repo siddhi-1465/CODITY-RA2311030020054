@@ -7,6 +7,7 @@ CODITY is a production-inspired distributed job scheduler with atomic PostgreSQL
 - Node.js 22+
 - Docker Desktop
 - npm
+## Demo Video [Google drive](https://drive.google.com/file/d/1masfp2yoqkP077wUEkRomd4d35WSwJh3/view?usp=drivesdk)
 
 ## Run locally
 1. Copy `.env.example` to `.env` if `.env` is missing.
